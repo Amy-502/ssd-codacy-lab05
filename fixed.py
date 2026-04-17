@@ -11,8 +11,10 @@ def get_user(username):
     cursor.execute(query, (username,))
     return cursor.fetchall()
 
+
 def generate_token():
     return str(secrets.randbelow(900000) + 100000)
+
 
 print(get_user("admin"))
 print(generate_token())
